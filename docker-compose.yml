@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   backend:
     build: ./backend
@@ -90,8 +88,8 @@ services:
 
   mobile:
     build:
-      context: mobile/viralmastergpt_app
-      dockerfile: ../mobile/Dockerfile
+      context: .
+      dockerfile: mobile/Dockerfile
     ports:
       - "3000:80"
     depends_on:

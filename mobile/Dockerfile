@@ -4,7 +4,7 @@ FROM mobile-flutter-builder as builder
 
 WORKDIR /app
 
-# Copia solo el pubspec.yaml
+# Copia el pubspec.yaml
 COPY ./viralmastergpt_app/pubspec.yaml .
 
 # Instala dependencias
